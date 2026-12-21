@@ -1,6 +1,6 @@
 ## 💫 About Me:
 
-A Computer Science student at State University of Jakarta (Universitas Negeri Jakarta), dedicated to writing software that does exactly what it should, for as long as it should.
+A Computer Science student dedicated to writing software that does exactly what it should, for as long as it should.
 
 I enjoy shipping functional web applications and backend services, mostly working with **TypeScript**, **Node.js**, **Express.js**, and **PostgreSQL**.
 
