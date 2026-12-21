@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=800&amp;color=E5484D&amp;vCenter=true&amp;width=680&amp;height=35&amp;lines=Backend+%26+Full-Stack+Developer;Computer+Science+Student;Fueled+by+coffee.+Defined+by+code." alt="Typing SVG" />
 
-<img src="./terminal.svg" width="680" alt="noireveil terminal" />
+<img src="./terminal.svg" width="680" height="408" alt="noireveil terminal" />
 
 # <samp>Tech Stack</samp>
 
