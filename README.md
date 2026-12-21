@@ -1,6 +1,6 @@
 ## About Me
 
-<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=E5484D&vCenter=true&width=680&height=35&lines=Backend+%26+Full-Stack+Developer;Computer+Science+Student;Fueled+by+coffee.+Defined+by+code](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=E5484D&vCenter=true&width=680&height=35&lines=Backend+%26+Full-Stack+Developer;Computer+Science+Student;Fueled+by+coffee.+Defined+by+code)." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=800&amp;color=E5484D&amp;vCenter=true&amp;width=680&amp;height=35&amp;lines=Backend+%26+Full-Stack+Developer;Computer+Science+Student;Fueled+by+coffee.+Defined+by+code." alt="Typing SVG" />
 
 <img src="./terminal.svg" width="680" alt="noireveil terminal" />
 
