@@ -1,12 +1,10 @@
-## 💫 About Me:
+## About Me
 
-A Computer Science student dedicated to writing software that does exactly what it should, for as long as it should.
+<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=E5484D&vCenter=true&width=680&height=35&lines=Backend+%26+Full-Stack+Developer;Computer+Science+Student;Fueled+by+coffee.+Defined+by+code](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=E5484D&vCenter=true&width=680&height=35&lines=Backend+%26+Full-Stack+Developer;Computer+Science+Student;Fueled+by+coffee.+Defined+by+code)." alt="Typing SVG" />
 
-I enjoy shipping functional web applications and backend services, mostly working with **TypeScript**, **Node.js**, **Express.js**, and **PostgreSQL**.
+<img src="./terminal.svg" width="680" alt="noireveil terminal" />
 
-Currently exploring **Svelte** and **ElysiaJS** with **Drizzle ORM** for full-stack TypeScript development, **React Native** for mobile, and **GPUI** (a Rust UI framework) for lightweight desktop apps.
-
-## 💻 Tech Stack:
+## Tech Stack
 
 ### Working With
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
